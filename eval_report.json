@@ -1,0 +1,54 @@
+[
+  {
+    "field_score": 100.0,
+    "item_f1": 100.0,
+    "final_score": 100.0,
+    "field_details": {
+      "invoice_no": {
+        "ok": true,
+        "gt": "0189055538",
+        "pred": "0189055538",
+        "weight": 10
+      },
+      "buyer_name": {
+        "ok": true,
+        "gt": "林蓉",
+        "pred": "林蓉",
+        "weight": 6
+      },
+      "buyer_tax_no": {
+        "ok": true,
+        "gt": "510113********0429",
+        "pred": "510113********0429",
+        "weight": 10
+      },
+      "seller_name": {
+        "ok": true,
+        "gt": "成都市锦江妇幼保健院",
+        "pred": "成都市锦江妇幼保健院",
+        "weight": 6
+      },
+      "seller_tax_no": {
+        "ok": true,
+        "gt": null,
+        "pred": null,
+        "weight": 10
+      },
+      "invoice_date": {
+        "ok": true,
+        "gt": "2026-12-07",
+        "pred": "2026-12-07",
+        "weight": 4
+      },
+      "total_amount_with_tax": {
+        "ok": true,
+        "gt": "2157.00",
+        "pred": "2157",
+        "weight": 10
+      }
+    },
+    "invoice_type": "医疗收费电子票据",
+    "sample_id": "s002",
+    "file_path": "./invoice_files/medicine_1_invoice.pdf"
+  }
+]
